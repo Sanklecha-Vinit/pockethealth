@@ -1,0 +1,30 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (future-safe)
+node_modules/
+npm-debug.log
+
+# PHP composer (if added later)
+vendor/
+
+# Logs
+*.log
+logs/
+
+# Environment files
+.env
+*.env
+
+# Cache / temp
+*.cache
+*.tmp
+*.bak
+
+# IDE-specific
+.vscode/
+.idea/
+
+# Backups / archives
+*.zip
